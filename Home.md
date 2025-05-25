@@ -82,7 +82,7 @@ amcloud-notification/
 3. **Compiler et démarrer**
    ```bash
    cd backend
-   mvn clean install
+   mvn clean install //Ne marche pas lorsque les depenses spring-boot ne sont pas à jours  
    mvn spring-boot:run
    ```
    - L’API est accessible sur [http://localhost:8085](http://localhost:8085) par défaut.
@@ -125,7 +125,7 @@ Authorization: Bearer <JWT>
 ## 7. Lancement des tests backend
 
 ```bash
-mvnw test
+mvn test
 ```
 
 ---
@@ -160,8 +160,8 @@ docker build -t amcloud-notification-backend .
 
 ## 11. Ressources complémentaires
 
-- [Guide de Démarrage Rapide](./QUICKSTART.md)
-- [Architecture générale plateforme](../../docs/Architecture%20G%C3%A9n%C3%A9rale.md)
+- [Guide de Démarrage Rapide](https://github.com/Project-In3-Uds/amcloud-platform/wiki/Guide-de-D%C3%A9marrage-Rapide)
+- [Architecture générale plateforme](https://github.com/Project-In3-Uds/amcloud-platform/wiki/Architecture-G%C3%A9n%C3%A9rale)
 - [Spring Boot](https://spring.io/projects/spring-boot)
 
 ---
